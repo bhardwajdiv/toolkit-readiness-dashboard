@@ -1,0 +1,11 @@
+﻿field,stage,accuracy
+auth_methods,1 - First pass,0.7
+auth_methods,2 - After loop,0.55
+access,1 - First pass,0.65
+access,2 - After loop,0.65
+api_type,1 - First pass,0.95
+api_type,2 - After loop,0.9
+mcp,1 - First pass,0.7
+mcp,2 - After loop,0.65
+verdict,1 - First pass,0.75
+verdict,2 - After loop,0.75

@@ -1,0 +1,6 @@
+# Power BI temp / backup files
+*.pbix.bak
+~$*
+.DS_Store
+Thumbs.db
+desktop.ini
